@@ -1,0 +1,6 @@
+{
+  "name": "Zippit — 8-Minute Instant Grocery Delivery",
+  "description": "Order fresh groceries, dairy, fruits, vegetables, snacks, pharmacy essentials, and daily needs delivered in minutes with Zippit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
